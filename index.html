@@ -4,97 +4,155 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EBAC Tech Talks</title>
+    <title>Aniversario 04 03 1996</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Prata&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header class="hero">
-        <div class="container hero__content">
-            <img class="hero__logo" src="./ebac_logo.svg" alt="Logo da EBAC">
-            <p class="hero__eyebrow">Evento especial de tecnologia</p>
-            <h1 class="hero__title">
-                O maior evento de tecnologia do Brasil começa em
-                <span id="contador">carregando...</span>
-            </h1>
-            <div class="event-card">
-                <div class="event-card__item">
-                    <span class="event-card__label">Localização</span>
-                    <span class="event-card__value">Alfabarra, Barra Funda - São Paulo/SP</span>
+        <div class="hero__glow hero__glow--left"></div>
+        <div class="hero__glow hero__glow--right"></div>
+        <div class="container">
+            <nav class="topbar">
+                <span class="topbar__brand">Danrley Carvalho Avelar</span>
+                <span class="topbar__date">Nascimento: 04/03/1996</span>
+            </nav>
+
+            <div class="hero__content">
+                <div class="hero__text">
+                    <p class="hero__eyebrow">Para uma pessoa importante</p>
+                    <h1 class="hero__title">
+                        O palco agora e para celebrar uma historia que comecou em
+                        <span>04/03/1996</span>
+                    </h1>
+                    <p class="hero__description">
+                        A energia de evento continua, mas o tema mudou: esta pagina foi refeita
+                        para destacar um aniversario especial com contagem regressiva, clima
+                        elegante e uma atmosfera de festa.
+                    </p>
+
+                    <div class="hero__highlights">
+                        <div class="highlight">
+                            <span class="highlight__label">Proxima virada</span>
+                            <strong class="highlight__value" id="proximo-aniversario">Carregando...</strong>
+                        </div>
+                        <div class="highlight">
+                            <span class="highlight__label">Nova idade</span>
+                            <strong class="highlight__value" id="nova-idade">Carregando...</strong>
+                        </div>
+                    </div>
                 </div>
-                <div class="event-card__item">
-                    <span class="event-card__label">Preço</span>
-                    <span class="event-card__value">A partir de R$ 129,00</span>
-                </div>
-                <div class="event-card__item">
-                    <span class="event-card__label">Quando</span>
-                    <span class="event-card__value">10/11/2026 às 19h00</span>
-                </div>
-                <a class="button" href="#inscricao">Garantir minha vaga</a>
+
+                <aside class="countdown-card">
+                    <span class="countdown-card__eyebrow">Contagem regressiva</span>
+                    <h2 class="countdown-card__title">Falta pouco para o proximo aniversario</h2>
+                    <p class="countdown-card__time" id="contador">carregando...</p>
+                    <div class="countdown-card__details">
+                        <div>
+                            <span class="countdown-card__label">Data base</span>
+                            <span class="countdown-card__value">04 de marco de 1996</span>
+                        </div>
+                        <div>
+                            <span class="countdown-card__label">Clima</span>
+                            <span class="countdown-card__value">brilho, memoria e celebracao</span>
+                        </div>
+                    </div>
+                    <a class="button" href="#programacao">Ver a programacao</a>
+                </aside>
             </div>
         </div>
     </header>
 
     <main>
-        <section class="topic topic--blue">
-            <div class="container topic__content">
-                <div class="topic__text">
-                    <span class="topic__tag">Trilha 01</span>
-                    <h2>Front-end</h2>
-                    <p>
-                        Descubra como criar interfaces modernas, responsivas e performáticas.
-                        Vamos falar sobre HTML, CSS, JavaScript e boas práticas para construir
-                        experiências digitais marcantes.
-                    </p>
+        <section class="story">
+            <div class="container story__grid">
+                <div class="story__intro">
+                    <span class="section-tag">Aniversario em destaque</span>
+                    <h2>De 1996 ate hoje, uma trajetoria que merece ser comemorada em grande estilo.</h2>
                 </div>
-                <img class="topic__image" src="./frontend.png" alt="Ilustração da trilha de front-end">
+                <div class="story__cards">
+                    <article class="story-card">
+                        <span class="story-card__number">01</span>
+                        <h3>Origem da data</h3>
+                        <p>O dia 04/03/1996 vira o centro da narrativa e transforma a antiga landing page em um convite para celebrar vida, lembrancas e novas fases.</p>
+                    </article>
+                    <article class="story-card">
+                        <span class="story-card__number">02</span>
+                        <h3>Clima repaginado</h3>
+                        <p>O visual troca o tom corporativo por uma direcao mais calorosa, luminosa e festiva, sem perder impacto visual e leitura.</p>
+                    </article>
+                    <article class="story-card">
+                        <span class="story-card__number">03</span>
+                        <h3>Expectativa crescendo</h3>
+                        <p>A contagem regressiva traz movimento para a pagina e reforca a sensacao de que a proxima celebracao ja tem hora para chegar.</p>
+                    </article>
+                </div>
             </div>
         </section>
 
-        <section class="topic topic--purple topic--image-left">
-            <div class="container topic__content">
-                <div class="topic__text">
-                    <span class="topic__tag">Trilha 02</span>
-                    <h2>Backend</h2>
-                    <p>
-                        Entenda como funcionam APIs, bancos de dados, autenticação e arquitetura
-                        de aplicações. Uma trilha pensada para quem quer dominar a lógica por
-                        trás de produtos escaláveis.
-                    </p>
+        <section class="moments">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-tag">Momentos da celebracao</span>
+                    <h2>Um roteiro pensado para transformar o aniversario em experiencia.</h2>
                 </div>
-                <img class="topic__image" src="./backend.png" alt="Ilustração da trilha de backend">
+
+                <div class="moments__grid" id="programacao">
+                    <article class="moment-card">
+                        <span class="moment-card__time">18h30</span>
+                        <h3>Recepcao especial</h3>
+                        <p>Entrada com musica, fotos e um ambiente preparado para abrir a noite com energia leve e marcante.</p>
+                    </article>
+                    <article class="moment-card">
+                        <span class="moment-card__time">20h00</span>
+                        <h3>Brinde ao novo ciclo</h3>
+                        <p>O momento principal da festa, reunindo pessoas queridas para celebrar a nova idade com afeto e presenca.</p>
+                    </article>
+                    <article class="moment-card">
+                        <span class="moment-card__time">21h30</span>
+                        <h3>Musica e memorias</h3>
+                        <p>Uma sequencia de lembrancas, conversas e trilha sonora para deixar a noite com cara de momento inesquecivel.</p>
+                    </article>
+                </div>
             </div>
         </section>
 
-        <section class="topic topic--gold">
-            <div class="container topic__content">
-                <div class="topic__text">
-                    <span class="topic__tag">Trilha 03</span>
-                    <h2>Data Science</h2>
-                    <p>
-                        Explore análise de dados, visualização e fundamentos de machine learning
-                        para transformar informação em estratégia. Ideal para quem quer tomar
-                        decisões guiadas por dados.
-                    </p>
+        <section class="gallery">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-tag">Galeria especial</span>
+                    <h2>Quatro espacos prontos para destacar fotos marcantes dessa historia.</h2>
                 </div>
-                <img class="topic__image" src="./data.png" alt="Ilustração da trilha de ciência de dados">
+
+                <div class="gallery__grid">
+                    <figure class="photo-slot">
+                        <img class="photo-slot__image" src="WhatsApp Image 2026-04-29 at 10.34.32 AM (1).jpeg" alt="Arte de front-end">
+                    </figure>
+                    <figure class="photo-slot">
+                        <img class="photo-slot__image" src="WhatsApp Image 2026-04-29 at 10.34.32 AM (2).jpeg" alt="Arte de backend">
+                    </figure>
+                    <figure class="photo-slot">
+                        <img class="photo-slot__image" src="WhatsApp Image 2026-04-29 at 10.34.32 AM (3).jpeg" alt="Arte de dados">
+                    </figure>
+                    <figure class="photo-slot">
+                        <img class="photo-slot__image" src="WhatsApp Image 2026-04-29 at 10.34.32 AM.jpeg" alt="Arte de UI e UX">
+                    </figure>
+                </div>
             </div>
         </section>
 
-        <section class="topic topic--sunset topic--image-left" id="inscricao">
-            <div class="container topic__content">
-                <div class="topic__text">
-                    <span class="topic__tag">Trilha 04</span>
-                    <h2>UI/UX</h2>
-                    <p>
-                        Aprenda a desenhar experiências mais intuitivas e encantadoras. Vamos
-                        reunir repertório visual, pesquisa com usuários e princípios de usabilidade
-                        para criar produtos digitais com impacto real.
-                    </p>
+        <section class="featured-photo">
+            <div class="container">
+                <div class="featured-photo__card">
+                    <div class="featured-photo__text">
+                        <span class="section-tag">Foto em destaque</span>
+                        <h2>Uma area especial para um momento especial.</h2>
+                        <p>Depois da galeria com quatro registros, esta arte ganha mais espaço para funcionar como o grande destaque visual.</p>
+                    </div>
+                    <img class="featured-photo__image" src="IMG_1754.jpg" alt="Imagem em destaque da pagina">
                 </div>
-                <img class="topic__image" src="./ui-ux.png" alt="Ilustração da trilha de UI e UX">
             </div>
         </section>
     </main>
